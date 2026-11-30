@@ -1,5 +1,8 @@
 # beq
 
+##DISCONTINUED! See beq_codex for its successor
+
+
 This repository contains:
 1) Discord bot, based upon example bot: https://medium.com/@renesansz/tutorial-creating-a-simple-discord-bot-9465a2764dc0
 2) rest-like service, "Ask beq" (somewhat discontinued - may not work as it should, so be careful)
