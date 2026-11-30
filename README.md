@@ -1,6 +1,6 @@
 # beq
 
-##DISCONTINUED! See beq_codex for its successor
+#DISCONTINUED! See beq_codex for its successor
 
 
 This repository contains:
